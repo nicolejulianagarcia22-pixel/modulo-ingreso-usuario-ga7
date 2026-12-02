@@ -1,0 +1,12 @@
+-- Database creation script
+CREATE DATABASE IF NOT EXISTS db_proyecto;
+USE db_proyecto;
+
+CREATE TABLE IF NOT EXISTS usuarios (
+    id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+    nombre VARCHAR(100) NOT NULL,
+    correo VARCHAR(100) NOT NULL UNIQUE,
+    tipo_usuario VARCHAR(30) NOT NULL DEFAULT 'CLIENTE',
+    estado VARCHAR(20) NOT NULL DEFAULT 'ACTIVO',
+    fecha_registro TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
